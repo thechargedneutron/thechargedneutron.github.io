@@ -1,0 +1,15 @@
+{
+ "name": "Kumar Ashutosh",
+ "role": "Research Scientist, Meta Reality Labs",
+ "email": "kumar.ashutosh.ee@gmail.com",
+ "links": {
+  "CV": "https://ashutoshkr.me/cv.pdf",
+  "Google Scholar": "https://scholar.google.co.in/citations?user=GDqE4f8AAAAJ",
+  "GitHub": "https://github.com/thechargedneutron",
+  "LinkedIn": "https://linkedin.com/in/kumar-ashutosh-07",
+  "X": "https://twitter.com/chargedneutron_"
+ },
+ "research_statement": "I work on video understanding for human skill: how machines can learn, assess and coach physical and procedural tasks. The goal is an AI coach for anything, from cooking to your favorite sport.",
+ "blog_statement": "AI has changed the way we write. That&rsquo;s why I label my posts as pre-AI and post-AI.",
+ "personal": "Outside of work, I watch and play soccer, and I like getting outdoors for runs and hikes."
+}

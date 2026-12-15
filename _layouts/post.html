@@ -1,68 +1,29 @@
 ---
 layout: default
 ---
-
-<a class="btn" href= "{{ site.url }}/" >
-  Home
-</a>
-
-
-<div id="post">
-  <header class="post-header">
-    <h1 title="{{ page.title | escape }}">{{ page.title }}</h1>
-    <span class="post-meta">
-      <span class="post-date">
-        {{ page.date | date: "%-d %b %Y" | upcase }}
-      </span>
-      •
-      {% include read_time.html %}
-    </span>
-
-  </header>
-
-  {% if page.image.feature %}
-  <div class="post-image-feature">
-    <img class="feature-image" src=
-    {% if page.image.feature contains 'https' or page.image.feature contains 'http' %}
-    "{{ page.image.feature }}"
-    {% else %}
-    "{{ site.url }}/img/{{ page.image.feature }}"
-    {% endif %}
-    alt="{{ page.title | escape }} feature image">
-
-    {% if page.image.credit %}
-    <span class="image-credit">Location: <a href="{{ page.image.creditlink }}">{{ page.image.credit }}</a></span>
-    {% endif %}
-  </div><!-- /.image-wrap -->
-  {% endif %}
-
-  <article class="post-content">
-    {{ content }}
-  </article>
-</div>
-
-<div class="share-buttons">
-  <h6>Share on: </h6>
-  <ul>
-    <li>
-      <a href="https://twitter.com/intent/tweet?text={{ site.url }}{{ page.url }}" class="twitter btn" title="Share on Twitter"><i class="fa fa-twitter"></i><span> Twitter</span></a>
-    </li>
-    <li>
-      <a href="https://www.facebook.com/sharer/sharer.php?u={{ site.url }}{{ page.url }}" class="facebook btn" title="Share on Facebook"><i class="fa fa-facebook"></i><span> Facebook</span></a>
-    </li>
-    <li>
-      <a href="https://plus.google.com/share?url={{ site.url }}{{ page.url }}" class="google-plus btn" title="Share on Google Plus"><i class="fa fa-google-plus"></i><span> Google+</span></a>
-    </li>
-    <li>
-      <a href="https://news.ycombinator.com/submitlink?u={{ site.url }}{{ page.url }}" class="hacker-news btn" title="Share on Hacker News"><i class="fa fa-hacker-news"></i><span> Hacker News</span></a>
-    </li>
-    <li>
-      <a href="https://www.reddit.com/submit?url={{ site.url }}{{ page.url }}" class="reddit btn" title="Share on Reddit"><i class="fa fa-reddit"></i><span> Reddit</span></a>
-    </li>
-  </ul>
-</div><!-- end share-buttons -->
-
-{% if site.owner.disqus-shortname and page.comments == true %}
-<div id="disqus_thread"></div>
-{% include disqus.html %}
-{% endif %}
+{%- assign info = site.data.blog[page.slug] -%}
+{%- if info -%}
+  {%- assign blog_posts = "" | split: "" -%}
+  {%- for p in site.posts -%}{%- if site.data.blog[p.slug] -%}{%- assign blog_posts = blog_posts | push: p -%}{%- endif -%}{%- endfor -%}
+  {%- for p in blog_posts -%}{%- if p.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+  {%- assign newer_i = i | minus: 1 -%}{%- assign older_i = i | plus: 1 -%}
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">{{ site.data.profile.name }}</a><span>/</span><a href="/#blog">Blog</a></nav>
+{%- else -%}
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">{{ site.data.profile.name }}</a><span>/</span><a href="/#research">Research</a></nav>
+{%- endif %}
+<div class="post-meta"><span class="cat">{% if info %}{{ info.cat }}{% else %}Paper{% endif %}</span><span>&middot;</span><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%b %-d, %Y' }}</time><span>&middot;</span><span>{% include lab/read_time.html content=content %}</span></div>
+<h1 class="post-title">{{ page.title }}</h1>
+{%- if info.photo %}
+<figure class="feat"><img src="{{ info.photo }}" alt="">{% if info.caption %}<figcaption>{{ info.caption }}</figcaption>{% endif %}</figure>
+{%- elsif page.image.feature %}
+<figure class="feat fig"><img src="{% if page.image.feature contains 'http' %}{{ page.image.feature }}{% else %}/img/{{ page.image.feature }}{% endif %}" alt="">{% if page.image.credit %}<figcaption>Location: <a href="{{ page.image.creditlink }}">{{ page.image.credit }}</a></figcaption>{% endif %}</figure>
+{%- endif %}
+<article class="prose">
+{{ content }}
+</article>
+{%- if info %}
+<nav class="pn" aria-label="More posts">
+  {%- if older_i < blog_posts.size -%}{%- assign o = blog_posts[older_i] -%}<a href="{{ o.url }}"><small>&larr; Older</small>{{ o.title }}</a>{%- endif -%}
+  {%- if newer_i >= 0 -%}{%- assign n = blog_posts[newer_i] -%}<a class="nx" href="{{ n.url }}"><small>Newer &rarr;</small>{{ n.title }}</a>{%- endif -%}
+</nav>
+{%- endif %}

@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{%- comment -%} One page, like the mockup: Research, Blog and Life are all in the HTML; site.js shows one at a time (#research, #blog, #life). {%- endcomment -%}
+{% include lab/hero.html %}
+<h2 id="news">News</h2>
+<ul class="news">{% for n in site.data.news limit: 6 %}<li><time>{{ n.date }}</time><span>{{ n.text }}</span></li>{% endfor %}</ul>
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <a href="#research" data-tab="research" aria-current="page">Research<span class="c">{{ site.data.papers.size }}</span></a>
+  <a href="#blog" data-tab="blog">Blog<span class="c">{{ site.data.blog.size }}</span></a>
+  {%- if site.show_life %}
+  <a href="#life" data-tab="life">Life</a>{% endif %}
+</nav>
+<div class="tabpane">
+{{ content }}
+</div>

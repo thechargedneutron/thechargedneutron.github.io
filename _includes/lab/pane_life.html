@@ -1,0 +1,14 @@
+{%- assign L = site.data.life -%}
+{%- assign countries = L.places | map: "country" | uniq -%}
+<div class="filters lifenav" role="group" aria-label="Life sections"><button type="button" data-sec="travel" aria-pressed="true">Travel<span class="c">{{ L.places.size }}</span></button><button type="button" data-sec="bookshelf" aria-pressed="false">Bookshelf<span class="c">{{ L.books.size }}</span></button></div>
+<section class="era"><div class="era-h" id="travel"><span>Travel</span><span class="n">{{ L.places.size }} places &middot; {{ countries.size }} countries</span></div>
+  <div id="life-root"><noscript><ul class="list">{% for p in L.places %}<li><span class="k">{{ p.when }}</span><span><b>{{ p.name }}</b>{% if p.region != p.name %}, {{ p.region }}{% endif %}. {{ p.note }}</span></li>{% endfor %}</ul></noscript></div>
+</section>
+<section class="era"><div class="era-h" id="bookshelf"><span>Bookshelf</span><span class="n">{{ L.books.size }} books</span></div>
+  <ul class="books">
+  {%- for b in L.books %}
+    <li><div class="cover" style="--bc:{{ b.color }}" aria-hidden="true"><span class="ct{% if b.title.size > 24 %} long{% endif %}">{{ b.title }}</span><span class="ca">{{ b.author }}</span></div>{% if b.now %}<div class="now">Reading now</div>{% endif %}<div class="bk-t">{{ b.title }}</div><div class="bk-a">{{ b.author }}</div><p><span class="op">Opinion</span>{{ b.opinion }}</p></li>
+  {%- endfor %}
+  </ul>
+</section>
+<script>window.LIFE = {{ L | jsonify }};</script>

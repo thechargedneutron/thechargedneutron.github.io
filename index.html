@@ -1,4 +1,14 @@
 ---
-layout: post_listing
+layout: home
 permalink: /
+seo_description: "Kumar Ashutosh is a Research Scientist at Meta Reality Labs working on video understanding for human skill: how machines can learn, assess and coach physical and procedural tasks."
 ---
+<div class="pane on" id="pane-research" data-tab="research">
+{% include lab/pane_research.html %}
+</div>
+<div class="pane" id="pane-blog" data-tab="blog">
+{% include lab/pane_blog.html %}
+</div>
+{% if site.show_life %}<div class="pane" id="pane-life" data-tab="life" data-nosnippet>
+{% include lab/pane_life.html %}
+</div>{% endif %}

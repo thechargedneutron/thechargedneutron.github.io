@@ -1,0 +1,98 @@
+{
+ "experience": [
+  {
+   "y": "2026 &ndash; now",
+   "t": "Research Scientist",
+   "o": "Meta Reality Labs &middot; Sunnyvale, CA",
+   "d": "Building AI-coach algorithms for Aria AI glasses that perceive human activity and guide people in learning real-world skills.",
+   "c": [
+    "Egocentric AI",
+    "Wearables",
+    "Skill coaching"
+   ]
+  },
+  {
+   "y": "2021 &ndash; 2026",
+   "t": "Ph.D., Computer Science",
+   "o": "UT Austin &middot; advised by Kristen Grauman",
+   "d": "Thesis: Video Understanding for Learning and Assessing Skill. 9 CVPR papers, including an oral and three highlights.",
+   "c": [
+    "Video understanding",
+    "Video-language"
+   ]
+  },
+  {
+   "y": "Summer 2025",
+   "t": "Research Scientist Intern",
+   "o": "GenAI, Meta &middot; New York",
+   "d": "Human-centric reward models for generative video.",
+   "c": []
+  },
+  {
+   "y": "2022 &ndash; 2025",
+   "t": "Research Intern, then Visiting Researcher",
+   "o": "FAIR, Meta AI &middot; New York and Austin",
+   "d": "HierVL, MILS and Ego-Exo4D, with Rohit Girdhar, Lorenzo Torresani and Ishan Misra.",
+   "c": []
+  },
+  {
+   "y": "2016 &ndash; 2021",
+   "t": "B.Tech + M.Tech, Electrical Engineering",
+   "o": "IIT Bombay &middot; minor in Computer Science",
+   "d": "Master&rsquo;s thesis on 3D shape reconstruction with view planning, with Subhasis Chaudhuri. Internships at Sony (Japan), NUS (Singapore), 360World (Budapest) and Google Summer of Code.",
+   "c": []
+  }
+ ],
+ "awards": [
+  {
+   "year": "2026",
+   "text": "EgoVis Distinguished Paper Award for ExpertAF and for Ego-Exo4D"
+  },
+  {
+   "year": "2025",
+   "text": "EgoVis Distinguished Paper Award for HierVL"
+  },
+  {
+   "year": "2024",
+   "text": "CVPR oral (Ego-Exo4D, top 0.8%) and highlight (Detours, top 2.8%)"
+  },
+  {
+   "year": "2024",
+   "text": "Outstanding reviewer at CVPR (top 2% of 10k) and top reviewer at NeurIPS (top 8% of 14k)"
+  },
+  {
+   "year": "2023",
+   "text": "CVPR highlight (HierVL, top 2.5%)"
+  },
+  {
+   "year": "2021",
+   "text": "AISTATS oral (top 3%)"
+  },
+  {
+   "year": "2016",
+   "text": "Rashtrapati Puraskar (President&rsquo;s Award), and 99.97 percentile in JEE Main"
+  }
+ ],
+ "talks": [
+  {
+   "year": "2025",
+   "text": "Invited talk on MILS at Cohere"
+  },
+  {
+   "year": "2025",
+   "text": "FIction oral at the EgoVis Workshop, CVPR"
+  },
+  {
+   "year": "2024",
+   "text": "Ego4D Winter Symposium; invited talk at IIT Delhi on long-video understanding"
+  },
+  {
+   "year": "2023",
+   "text": "Invited talk at the Large Scale Holistic Video Understanding workshop, CVPR"
+  },
+  {
+   "year": "Service",
+   "text": "Reviewer for CVPR, ICCV, ECCV, NeurIPS, ICML, IJCV, AAAI, WACV, ACCV"
+  }
+ ]
+}
