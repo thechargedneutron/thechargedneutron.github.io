@@ -4,6 +4,15 @@
 {%- else -%}{%- assign description = site.description -%}{%- endif -%}
 {%- if page.image.feature -%}{%- capture og_image -%}{{ site.url }}/img/{{ page.image.feature }}{%- endcapture -%}{%- else -%}{%- capture og_image -%}{{ site.url }}/assets/lab/me.jpg{%- endcapture -%}{%- endif -%}
 <head>
+{%- if jekyll.environment == "production" %}
+<!-- Google tag (GA4). Only on the live site; local and preview builds skip it. -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W6KQW7BJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+{%- endif %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ title }}</title>
