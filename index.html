@@ -9,6 +9,6 @@ seo_description: "Kumar Ashutosh is a Research Scientist at Meta Reality Labs wo
 <div class="pane" id="pane-blog" data-tab="blog">
 {% include lab/pane_blog.html %}
 </div>
-<div class="pane" id="pane-life" data-tab="life" data-nosnippet>
+{% if site.show_life %}<div class="pane" id="pane-life" data-tab="life" data-nosnippet>
 {% include lab/pane_life.html %}
-</div>
+</div>{% endif %}

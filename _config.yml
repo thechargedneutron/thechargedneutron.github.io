@@ -5,6 +5,9 @@
 #
 title: Kumar Ashutosh
 email:
+# Life tab is hidden until its content is ready; set to true to show it.
+show_life: false
+
 description: "Kumar Ashutosh, Research Scientist at Meta Reality Labs, working on video understanding for human skill."
 url: "https://ashutoshkr.me" # the base hostname & protocol for your site (canonical domain)
 keywords: ["blog", "jekyll"]

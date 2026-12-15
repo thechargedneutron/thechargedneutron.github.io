@@ -8,7 +8,8 @@ layout: default
 <nav class="tabs" id="tabs" aria-label="Sections">
   <a href="#research" data-tab="research" aria-current="page">Research<span class="c">{{ site.data.papers.size }}</span></a>
   <a href="#blog" data-tab="blog">Blog<span class="c">{{ site.data.blog.size }}</span></a>
-  <a href="#life" data-tab="life">Life</a>
+  {%- if site.show_life %}
+  <a href="#life" data-tab="life">Life</a>{% endif %}
 </nav>
 <div class="tabpane">
 {{ content }}

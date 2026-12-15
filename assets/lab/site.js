@@ -1,7 +1,7 @@
 // Small enhancements on top of static pages: tab switching, TL;DR toggles and blog filters.
 (() => {
   // Tabs: Research, Blog and Life are all on the home page; show one at a time, like the mockup (#research, #blog, #life).
-  const TABS = ["research", "blog", "life"];
+  const TABS = [...document.querySelectorAll(".tabs a")].map(a => a.dataset.tab);
   const here = document.currentScript.src;   // world.js and life.js sit next to this file
   let lifeLoaded = false;
   function loadLife() {   // the world map is only needed once Life is opened
