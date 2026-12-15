@@ -2,7 +2,7 @@
 {%- for p in site.data.papers %}{% if p.image %}
 <div class="pub{% if p.award %} hl{% endif %}"><img src="{{ p.image }}" alt="" loading="lazy" width="180" height="112"><div>
   <div class="t">{{ p.title }}</div>
-  <div class="a">{{ p.authors | replace_first: 'Kumar Ashutosh', '<b>Kumar Ashutosh</b>' }}</div>
+  <div class="a">{% assign names = p.authors | split: ', ' %}{% for n in names %}{% assign key = n | remove: '*' %}{% assign url = site.data.authors[key] %}{% if key == 'Kumar Ashutosh' %}<b>{{ n }}</b>{% elsif url %}<a href="{{ url }}">{{ key }}</a>{% if n contains '*' %}*{% endif %}{% else %}{{ n }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
   {%- if p.authors contains '*' %}<div class="eq">* denotes equal contribution.</div>{% endif %}
   <div class="v">{{ p.venue }} {{ p.year }}{% if p.award %}<span class="aw">{{ p.award }}</span>{% endif %}</div>
   <div class="l">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>
