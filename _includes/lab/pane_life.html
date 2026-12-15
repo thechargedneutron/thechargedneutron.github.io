@@ -1,12 +1,3 @@
----
-layout: home
-tab: life
-title: Life
-permalink: /life/
-# placeholder content: keep out of search until the real places and books are in
-noindex: true
-sitemap: false
----
 {%- assign L = site.data.life -%}
 {%- assign countries = L.places | map: "country" | uniq -%}
 <div class="filters lifenav" role="group" aria-label="Life sections"><button type="button" data-sec="travel" aria-pressed="true">Travel<span class="c">{{ L.places.size }}</span></button><button type="button" data-sec="bookshelf" aria-pressed="false">Bookshelf<span class="c">{{ L.books.size }}</span></button></div>
@@ -21,5 +12,3 @@ sitemap: false
   </ul>
 </section>
 <script>window.LIFE = {{ L | jsonify }};</script>
-<script src="/assets/lab/world.js" defer></script>
-<script src="/assets/lab/life.js" defer></script>

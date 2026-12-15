@@ -7,9 +7,9 @@ layout: default
   {%- for p in site.posts -%}{%- if site.data.blog[p.slug] -%}{%- assign blog_posts = blog_posts | push: p -%}{%- endif -%}{%- endfor -%}
   {%- for p in blog_posts -%}{%- if p.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
   {%- assign newer_i = i | minus: 1 -%}{%- assign older_i = i | plus: 1 -%}
-<nav class="crumb" aria-label="Breadcrumb"><a href="/">{{ site.data.profile.name }}</a><span>/</span><a href="/blog/#tabs">Blog</a></nav>
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">{{ site.data.profile.name }}</a><span>/</span><a href="/#blog">Blog</a></nav>
 {%- else -%}
-<nav class="crumb" aria-label="Breadcrumb"><a href="/">{{ site.data.profile.name }}</a><span>/</span><a href="/#tabs">Research</a></nav>
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">{{ site.data.profile.name }}</a><span>/</span><a href="/#research">Research</a></nav>
 {%- endif %}
 <div class="post-meta"><span class="cat">{% if info %}{{ info.cat }}{% else %}Paper{% endif %}</span><span>&middot;</span><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%b %-d, %Y' }}</time><span>&middot;</span><span>{% include lab/read_time.html content=content %}</span></div>
 <h1 class="post-title">{{ page.title }}</h1>

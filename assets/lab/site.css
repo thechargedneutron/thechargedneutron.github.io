@@ -1,5 +1,4 @@
 /* Kumar Ashutosh site. Ported from the approved "Lab Page" mockup (website-templates/src); one calm 860px column. */
-@view-transition{navigation:auto}
 html,body{margin:0}
 body{background:#fff}
 /* ============ Template shared ============ */
@@ -204,6 +203,8 @@ body{background:#fff}
 .t1 .cvlink{font-weight:600}
 .t1 .js-only{display:none}
 .js .t1 .js-only{display:revert}
+/* tabs: without JS all three sections show in order; with JS only the chosen one */
+.js .t1 .pane:not(.on){display:none}
 @media (max-width:640px){
   .t1 .exp li{grid-template-columns:1fr; gap:2px}
   .t1 .tabs{gap:20px} .t1 .tabs a{font-size:19px}

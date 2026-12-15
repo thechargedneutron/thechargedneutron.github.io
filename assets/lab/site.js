@@ -1,16 +1,27 @@
-// Small enhancements on top of static pages: TL;DR toggles, blog filters, and keeping the page still when switching tabs.
+// Small enhancements on top of static pages: tab switching, TL;DR toggles and blog filters.
 (() => {
-  // Switching tabs loads a new page; restore the scroll position so the page doesn't jump to the top.
-  const KEY = "tabScrollY";
-  const saved = sessionStorage.getItem(KEY);
-  if (saved !== null && document.getElementById("tabs")) {
-    sessionStorage.removeItem(KEY);
-    window.scrollTo(0, +saved);
+  // Tabs: Research, Blog and Life are all on the home page; show one at a time, like the mockup (#research, #blog, #life).
+  const TABS = ["research", "blog", "life"];
+  const here = document.currentScript.src;   // world.js and life.js sit next to this file
+  let lifeLoaded = false;
+  function loadLife() {   // the world map is only needed once Life is opened
+    if (lifeLoaded) return;
+    lifeLoaded = true;
+    const add = (src, then) => { const s = document.createElement("script"); s.src = src; s.onload = then; document.body.appendChild(s); };
+    add(new URL("world.js", here), () => add(new URL("life.js", here)));
+  }
+  function route(landOnTabs) {
+    const h = location.hash.slice(1), tab = TABS.includes(h) ? h : "research";
+    document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.dataset.tab === tab));
+    document.querySelectorAll(".tabs a").forEach(a => a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    if (tab === "life") loadLife();
+    if (landOnTabs) document.getElementById("tabs")?.scrollIntoView();
+  }
+  if (document.getElementById("tabs")) {
+    route(TABS.includes(location.hash.slice(1)));   // arriving from a post via /#blog: land on the tabs
+    addEventListener("hashchange", () => route(false));   // switching tabs: the page stays put
   }
   document.addEventListener("click", e => {
-    const tab = e.target.closest(".tabs a");
-    if (tab) { sessionStorage.setItem(KEY, String(window.scrollY)); return; }
-
     const tl = e.target.closest(".tlbtn");
     if (tl) {
       const open = tl.getAttribute("aria-expanded") !== "true";
