@@ -28,11 +28,11 @@ body{background:#fff}
 .t1 .pub .t{font-weight:600; font-size:16.5px; line-height:1.35; color:var(--ink)}
 .t1 .pub .a{font-size:14.5px; color:var(--muted); margin:3px 0}
 .t1 .pub .a b{color:var(--ink)}
-.t1 .pub .v{font-size:14.5px; font-style:italic}
+.t1 .pub .v{font-size:14.5px}
 .t1 .pub .aw{font-style:normal; font-weight:600; color:#b4361b; margin-left:6px}
 .t1 .pub .l{display:flex; gap:12px; font-size:14px; margin-top:4px}
 .t1 .older{margin:0; padding-left:18px; font-size:15px; display:grid; gap:6px}
-.t1 .older .v{color:var(--muted); font-style:italic}
+.t1 .older .v{color:var(--muted)}
 .t1 .foot{margin-top:56px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:13.5px}
 @media (max-width:640px){
   .t1 .hero{grid-template-columns:1fr} .t1 .photo{width:120px; height:120px; order:-1}
