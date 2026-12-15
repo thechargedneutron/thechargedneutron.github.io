@@ -1,0 +1,406 @@
+[
+ {
+  "id": "sportskills",
+  "title": "SportSkills: Physical Skill Learning from Sports Instructional Videos",
+  "authors": "Kumar Ashutosh, Chi Hsuan Wu, Kristen Grauman",
+  "venue": "arXiv",
+  "year": 2026,
+  "award": null,
+  "image": "/assets/lab/papers/sportskills.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2603.25163"
+   }
+  ],
+  "tldr": "Sports tutorials pair a demonstration with an explanation of the technique behind it, a natural source for teaching models the fine differences in physical skill. The goal is video models that can point you to the exact instruction you need to fix your own mistake."
+ },
+ {
+  "id": "huda",
+  "title": "Human detectors are surprisingly powerful reward models",
+  "authors": "Kumar Ashutosh, XuDong Wang, Xi Yin, Kristen Grauman, Adam Polyak, Ishan Misra, Rohit Girdhar",
+  "venue": "arXiv",
+  "year": 2026,
+  "award": null,
+  "image": "/assets/lab/papers/huda.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2601.14037"
+   },
+   {
+    "label": "Project",
+    "url": "https://huda-reward-model.github.io/"
+   }
+  ],
+  "tldr": "Off-the-shelf human detectors already know what a plausible body looks like, so their confidence can serve as a reward for training video generators. The goal is generated people who look and move realistically, without collecting new human labels."
+ },
+ {
+  "id": "stitch",
+  "title": "Stitch-a-Demo: Video Demonstration from Multistep Descriptions",
+  "authors": "Chi Hsuan Wu*, Kumar Ashutosh*, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2026,
+  "award": null,
+  "image": "/assets/lab/papers/stitch.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2503.13821"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/stitch-a-recipe/"
+   }
+  ],
+  "tldr": "Given a multistep instruction like a recipe, it finds a clip for every step and stitches them into one coherent demonstration, even across different source videos. The goal is to show people how to do a whole task, not just a single step."
+ },
+ {
+  "id": "skillsight",
+  "title": "SkillSight: Efficient First-Person Skill Assessment with Gaze",
+  "authors": "Chi Hsuan Wu, Kumar Ashutosh, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2026,
+  "award": null,
+  "image": "/assets/lab/papers/skillsight.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2511.19629"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/skillsight/"
+   }
+  ],
+  "tldr": "Skill shows not only in how you move but in where you look. A model that reads gaze alone can judge skill without keeping a camera running, which makes skill coaching practical on battery-limited smart glasses."
+ },
+ {
+  "id": "crosstrainer",
+  "title": "Learning Skill-Attributes for Transferable Assessment in Video",
+  "authors": "Kumar Ashutosh, Kristen Grauman",
+  "venue": "NeurIPS",
+  "year": 2025,
+  "award": null,
+  "image": "/assets/lab/papers/crosstrainer.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2511.13993"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/CrossTrainer/"
+   }
+  ],
+  "tldr": "Qualities like balance, control and hand position mean much the same across sports. Learning these shared skill attributes lets a model assess and give feedback in sports it has never seen, a step toward a coach that is not tied to one sport."
+ },
+ {
+  "id": "vid2coach",
+  "title": "Vid2Coach: Transforming How-To Videos into Task Assistants",
+  "authors": "Mina Huh, Zihui Xue, Ujjaini Das, Kumar Ashutosh, Kristen Grauman, Amy Pavel",
+  "venue": "UIST",
+  "year": 2025,
+  "award": null,
+  "image": "/assets/lab/papers/vid2coach.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2506.00717"
+   }
+  ],
+  "tldr": "Turns a how-to video into a smart-glasses assistant that explains each step, suggests non-visual techniques and checks your progress. The goal is to make learning from video accessible to blind and low-vision people."
+ },
+ {
+  "id": "mils",
+  "title": "LLMs can see and hear without any training",
+  "authors": "Kumar Ashutosh, Yossi Gandelsman, Xinlei Chen, Ishan Misra, Rohit Girdhar",
+  "venue": "ICML",
+  "year": 2025,
+  "award": null,
+  "image": "/assets/lab/papers/mils.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2501.18096"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/facebookresearch/MILS/"
+   }
+  ],
+  "tldr": "An LLM proposes answers, a multimodal model scores them, and the LLM refines its guesses over a few rounds. This gives a text-only LLM the ability to describe images, video and audio without any training."
+ },
+ {
+  "id": "fiction",
+  "title": "FIction: 4D Future Interaction Prediction from Video",
+  "authors": "Kumar Ashutosh, Georgios Pavlakos, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2025,
+  "award": "Highlight",
+  "image": "/assets/lab/papers/fiction.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2412.00932"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/FIction/"
+   }
+  ],
+  "tldr": "Watching a person in a room, it predicts which object they will reach for next, where that object is in 3D, and how their body will move to get there. The goal is assistants that anticipate what you are about to do, not just recognize what you did."
+ },
+ {
+  "id": "expertaf",
+  "title": "ExpertAF: Expert Actionable Feedback from Video",
+  "authors": "Kumar Ashutosh, Tushar Nagarajan, Georgios Pavlakos, Kris Kitani, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2025,
+  "award": "EgoVis Distinguished Paper",
+  "image": "/assets/lab/papers/expertaf.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2408.00672"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/ExpertAF/"
+   }
+  ],
+  "tldr": "Given a video of someone playing a sport, it writes the feedback an expert coach would give and shows what the corrected movement looks like. The goal is skill assessment that tells you what to change, not just a score."
+ },
+ {
+  "id": "detours",
+  "title": "Detours for Navigating Instructional Videos",
+  "authors": "Kumar Ashutosh, Zihui Xue, Tushar Nagarajan, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2024,
+  "award": "Highlight, top 2.8%",
+  "image": "/assets/lab/papers/detours.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2401.01823"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/detours/"
+   }
+  ],
+  "tldr": "While following a how-to video, you can ask for a change, such as a different ingredient or tool, and it finds the matching segment in another video. The goal is instructional video you can adapt to your own situation."
+ },
+ {
+  "id": "sounding",
+  "title": "SoundingActions: Learning How Actions Sound from Narrated Egocentric Videos",
+  "authors": "Changan Chen, Kumar Ashutosh, Rohit Girdhar, David Harwath, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2024,
+  "award": null,
+  "image": "/assets/lab/papers/sounding.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://changan.io/files/SoundingActions.pdf"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/soundingactions/"
+   }
+  ],
+  "tldr": "Learns what actions sound like from narrated first-person video, trusting a link between sound, sight and words only when all three agree. The goal is to use sound as another signal for understanding what people are doing."
+ },
+ {
+  "id": "egoexo",
+  "title": "Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives",
+  "authors": "Kristen Grauman, Andrew Westbury, Lorenzo Torresani, Kris Kitani, Jitendra Malik, Triantafyllos Afouras, Kumar Ashutosh, et al.",
+  "venue": "CVPR",
+  "year": 2024,
+  "award": "Oral, top 0.8% &middot; EgoVis Distinguished Paper",
+  "image": "/assets/lab/papers/egoexo.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2311.18259"
+   },
+   {
+    "label": "Project",
+    "url": "https://ego-exo4d-data.org"
+   }
+  ],
+  "tldr": "A large dataset of skilled activity, such as sports, music, dance and bike repair, filmed from the performer&rsquo;s own view and from cameras around them at the same time, with commentary from expert coaches. It was built to help AI understand, and eventually coach, skilled human activity."
+ },
+ {
+  "id": "vidosc",
+  "title": "Learning Object State Changes in Videos: An Open-World Perspective",
+  "authors": "Zihui Xue, Kumar Ashutosh, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2024,
+  "award": null,
+  "image": "/assets/lab/papers/vidosc.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2312.11782"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/VidOSC/"
+   }
+  ],
+  "tldr": "Finds when an object is before, during and after a change, like an apple being sliced, even for objects never seen in training. Recognizing state changes is how a system can tell whether a step of a task has actually been done."
+ },
+ {
+  "id": "taskgraph",
+  "title": "Video-Mined Task Graphs for Keystep Recognition in Instructional Videos",
+  "authors": "Kumar Ashutosh, Santhosh Kumar Ramakrishnan, Triantafyllos Afouras, Kristen Grauman",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "award": null,
+  "image": "/assets/lab/papers/taskgraph.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2307.08763"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/task_graph/"
+   }
+  ],
+  "tldr": "Learns from many how-to videos the order in which people usually carry out a task&rsquo;s steps, then uses that map to recognize steps in a new video. The goal is to understand a video as progress through a task rather than a string of isolated actions."
+ },
+ {
+  "id": "wys",
+  "title": "What You Say Is What You Show: Visual Narration Detection in Instructional Videos",
+  "authors": "Kumar Ashutosh, Rohit Girdhar, Lorenzo Torresani, Kristen Grauman",
+  "venue": "arXiv",
+  "year": 2023,
+  "award": null,
+  "image": "/assets/lab/papers/wys.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2301.02307"
+   }
+  ],
+  "tldr": "Narrators in how-to videos often talk about things they never show. This model detects which narrations are actually visible, so narration can be trusted as free supervision for learning from video."
+ },
+ {
+  "id": "hiervl",
+  "title": "HierVL: Learning Hierarchical Video-Language Embeddings",
+  "authors": "Kumar Ashutosh, Rohit Girdhar, Lorenzo Torresani, Kristen Grauman",
+  "venue": "CVPR",
+  "year": 2023,
+  "award": "Highlight, top 2.5% &middot; EgoVis Distinguished Paper",
+  "image": "/assets/lab/papers/hiervl.jpg",
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2301.02311"
+   },
+   {
+    "label": "Project",
+    "url": "https://vision.cs.utexas.edu/projects/hiervl/"
+   }
+  ],
+  "tldr": "Learns video-language embeddings at two levels: what is happening in each moment, and why, from a summary of the whole video. The goal is video representations that understand long activities, not just short clips."
+ },
+ {
+  "id": "roskd",
+  "title": "RoS-KD: A Robust Stochastic Knowledge Distillation Approach for Noisy Medical Imaging",
+  "authors": "Ajay Jaiswal, Kumar Ashutosh, Justin F Rousseau, Yifan Peng, Zhangyang Wang, Ying Ding",
+  "venue": "ICDM",
+  "year": 2022,
+  "award": null,
+  "image": null,
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2210.08388"
+   }
+  ],
+  "tldr": "Trains one student model from many teachers, each trained on a different overlapping slice of the data. The goal is medical image classifiers that stay reliable when their training labels are noisy."
+ },
+ {
+  "id": "nvs",
+  "title": "3D-NVS: A 3D Supervision Approach for Next View Selection",
+  "authors": "Kumar Ashutosh, Saurabh Kumar, Subhasis Chaudhuri",
+  "venue": "ICPR",
+  "year": 2022,
+  "award": null,
+  "image": null,
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2012.01743"
+   }
+  ],
+  "tldr": "Learns which camera view to capture next to best reconstruct an object in 3D, trained end to end with 3D supervision. The goal is accurate 3D reconstruction from as few views as possible."
+ },
+ {
+  "id": "bandit",
+  "title": "Bandit algorithms: Letting go of logarithmic regret for statistical robustness",
+  "authors": "Kumar Ashutosh, Jayakrishnan Nair, Anmol Kagrecha, Krishna Jagannathan",
+  "venue": "AISTATS",
+  "year": 2021,
+  "award": "Oral, top 3%",
+  "image": null,
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2006.12038"
+   }
+  ],
+  "tldr": "Shows a basic trade-off in bandit learning: algorithms with the strongest regret guarantees break when their assumptions about the data are slightly off. It then gives algorithms that stay robust at a small cost in regret."
+ },
+ {
+  "id": "mdp",
+  "title": "Lower Bounds for Policy Iteration on Multi-action MDPs",
+  "authors": "Kumar Ashutosh*, Sarthak Consul*, Bhishma Dedhia*, Parthasarathi Khirwadkar*, Sahil Shah*, Shivaram Kalyanakrishnan",
+  "venue": "IEEE CDC",
+  "year": 2020,
+  "award": null,
+  "image": null,
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://arxiv.org/abs/2009.07842"
+   }
+  ],
+  "tldr": "Builds decision problems on which policy iteration, a classic method for finding optimal policies, takes an exponential number of steps. This marks the limits of how fast the method can be guaranteed to run."
+ },
+ {
+  "id": "compe",
+  "title": "Hardware Performance Analysis of Mobile-Based Augmented Reality Systems",
+  "authors": "Kumar Ashutosh",
+  "venue": "IEEE ComPE",
+  "year": 2020,
+  "award": null,
+  "image": null,
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://ieeexplore.ieee.org/document/9200079/"
+   }
+  ],
+  "tldr": "Analyzes the hardware performance of mobile augmented reality systems."
+ },
+ {
+  "id": "eeg",
+  "title": "A Multilayer Network Approach for Studying Creative Ideation from EEG",
+  "authors": "Rohit Bose*, Kumar Ashutosh*, Junhua Li, Andrei Dragomir, Nitish Thakor, Anastasios Bezerianos",
+  "venue": "Brain Informatics",
+  "year": 2018,
+  "award": null,
+  "image": null,
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-05587-5_28"
+   }
+  ],
+  "tldr": "Models EEG recordings as a multilayer brain network to study how creative ideas form."
+ }
+]

@@ -1,0 +1,29 @@
+---
+layout: home
+tab: blog
+title: Blog
+permalink: /blog/
+seo_description: "Posts by Kumar Ashutosh on projects, travel, open source and ideas."
+---
+{%- assign posts = "" | split: "" -%}
+{%- for p in site.posts -%}{%- if site.data.blog[p.slug] -%}{%- assign posts = posts | push: p -%}{%- endif -%}{%- endfor -%}
+{%- assign cats = "All,Projects,Travel,Open source,Essays" | split: "," -%}
+<div class="intro"><p class="stmt">{{ site.data.profile.blog_statement }}</p></div>
+<div class="filters js-only" role="group" aria-label="Filter posts by category">
+{%- for c in cats -%}
+  {%- if c == "All" -%}{%- assign n = posts.size -%}{%- else -%}{%- assign n = 0 -%}{%- for p in posts -%}{%- if site.data.blog[p.slug].cat == c -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+  <button type="button" data-cat="{{ c }}" aria-pressed="{% if c == 'All' %}true{% else %}false{% endif %}">{{ c }}<span class="c">{{ n }}</span></button>
+{%- endfor -%}
+</div>
+<section class="era"><div class="era-h" id="post-ai"><span>Post-AI</span><span class="n">0 posts</span></div><p class="tba">To be added.</p></section>
+<section class="era"><div class="era-h" id="pre-ai"><span>Pre-AI</span><span class="n" data-count>{{ posts.size }} posts &middot; {{ posts.last.date | date: '%Y' }}&ndash;{{ posts.first.date | date: '%Y' }}</span></div>
+{%- assign by_year = posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- for g in by_year %}
+  <div class="yr" id="y-{{ g.name }}">{{ g.name }}</div>
+  <ul class="posts">
+  {%- for p in g.items -%}{%- assign b = site.data.blog[p.slug] %}
+    <li class="post-row" data-cat="{{ b.cat }}"><time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: '%b %-d' }}</time><div><a class="pt" href="{{ p.url }}">{{ p.title }}</a><div class="ex">{{ b.blurb }}</div><div class="meta"><span class="cat">{{ b.cat }}</span> &middot; {% include lab/read_time.html content=p.content %}</div></div>{% if b.thumb %}<img src="{{ b.thumb }}" alt="" loading="lazy" width="96" height="64">{% else %}<span></span>{% endif %}</li>
+  {%- endfor %}
+  </ul>
+{%- endfor %}
+</section>

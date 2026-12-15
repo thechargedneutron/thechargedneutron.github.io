@@ -1,0 +1,34 @@
+# Life tab content. PLACEHOLDERS: replace the notes, add photos, and fill in the bucket list and books.
+# places: where you've been. lat/lon place the photo bubble on the map; photo is optional (a placeholder image is drawn without one).
+# open: the place whose card is shown when the page loads.
+open: tokyo
+places:
+  - {id: tokyo, name: Tokyo and around, region: Japan, country: JPN, lat: 35.68, lon: 139.69, when: "2019", photo: /assets/lab/posts/japan-trip-1.jpg, note: "Eight weeks at Sony. Getting lost in Shinjuku is half the fun."}
+  - {id: andaman, name: Andaman Islands, region: India, country: IND, lat: 11.97, lon: 92.99, when: "2018", photo: /assets/lab/posts/andaman-trip.jpg, note: "An untouched paradise. Radhanagar Beach alone is worth the trip."}
+  - {id: sunnyvale, name: Sunnyvale, region: "California, USA", country: USA, lat: 37.37, lon: -122.04, when: "2026 – now", note: "Home now, a short ride from work at Meta Reality Labs."}
+  - {id: vancouver, name: Vancouver, region: Canada, country: CAN, lat: 49.28, lon: -123.12, when: "CVPR 2023, ICML 2025", note: "Mountains and ocean right next to the city."}
+  - {id: austin, name: Austin, region: "Texas, USA", country: USA, lat: 30.27, lon: -97.74, when: "2021 – 2026", note: "Five years of my Ph.D. Hot summers, great tacos."}
+  - {id: neworleans, name: New Orleans, region: "Louisiana, USA", country: USA, lat: 29.95, lon: -90.07, when: "NeurIPS 2023", note: "Live music on every corner."}
+  - {id: nashville, name: Nashville, region: "Tennessee, USA", country: USA, lat: 36.16, lon: -86.78, when: "CVPR 2025", note: "A conference city that never stops playing music."}
+  - {id: newyork, name: New York, region: USA, country: USA, lat: 40.71, lon: -74.01, when: "Summers 2022 and 2025", note: "Two summers at Meta. Nothing matches its energy."}
+  - {id: budapest, name: Budapest, region: Hungary, country: HUN, lat: 47.50, lon: 19.04, when: "2019", note: "Six weeks at 360World. The Danube at night is stunning."}
+  - {id: mumbai, name: Mumbai, region: India, country: IND, lat: 19.07, lon: 72.88, when: "2016 – 2021", note: "Five years at IIT Bombay. The city never slows down."}
+  - {id: delhi, name: Delhi, region: India, country: IND, lat: 28.61, lon: 77.21, when: "2024", note: "Gave an invited talk at IIT Delhi."}
+  - {id: arunachal, name: Arunachal Pradesh, region: India, country: IND, lat: 27.13, lon: 93.74, when: "2014 – 2016", note: "Finished school at KV NERIST, surrounded by green hills."}
+  - {id: singapore, name: Singapore, region: Singapore, country: SGP, lat: 1.35, lon: 103.82, when: "2018", note: "A summer of research at NUS. Spotless, and full of great food."}
+# bucket list: shown on the map as dashed bubbles
+bucket_list:
+  - {id: patagonia, name: Patagonia, region: Chile and Argentina, lat: -50.94, lon: -73.41, note: "Hike the W Trek in Torres del Paine."}
+  - {id: iceland, name: Iceland, region: Iceland, lat: 63.99, lon: -19.06, note: "Walk the Laugavegur trail."}
+  - {id: alps, name: Swiss Alps, region: Switzerland, lat: 46.02, lon: 7.75, note: "Hike under the Matterhorn from Zermatt."}
+  - {id: nepal, name: Everest Base Camp, region: Nepal, lat: 28.00, lon: 86.85, note: "Trek to Everest Base Camp."}
+  - {id: milford, name: Milford Track, region: New Zealand, lat: -44.67, lon: 167.93, note: "Walk the Milford Track."}
+# bookshelf: the first book with now: true is labelled "Reading now"; color is the cover color
+books:
+  - {title: The Art of Doing Science and Engineering, author: Richard Hamming, color: "#2f3e46", now: true, opinion: "Hamming on how to choose problems and do work that matters."}
+  - {title: Peak, author: Anders Ericsson & Robert Pool, color: "#1f4e79", opinion: "Expertise is built through deliberate practice, not innate talent."}
+  - {title: The Inner Game of Tennis, author: W. Timothy Gallwey, color: "#7a3b2e", opinion: "Performance improves when you stop over-instructing yourself."}
+  - {title: Range, author: David Epstein, color: "#5b6b2f", opinion: "Why generalists often win in a specialized world."}
+  - {title: Born to Run, author: Christopher McDougall, color: "#a0662a", opinion: "Ultrarunning, the Tarahumara, and running for the joy of it."}
+  - {title: Shoe Dog, author: Phil Knight, color: "#3b3b58", opinion: "The messy, honest story of building Nike."}
+  - {title: The Sports Gene, author: David Epstein, color: "#2e6b62", opinion: "How much of athletic skill is nature, and how much is practice."}

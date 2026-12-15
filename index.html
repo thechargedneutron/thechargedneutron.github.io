@@ -1,4 +1,26 @@
 ---
-layout: post_listing
+layout: home
+tab: research
 permalink: /
+seo_description: "Kumar Ashutosh is a Research Scientist at Meta Reality Labs working on video understanding for human skill: how machines can learn, assess and coach physical and procedural tasks."
 ---
+<div class="intro"><p class="stmt">{{ site.data.profile.research_statement }}</p></div>
+{%- for p in site.data.papers %}{% if p.image %}
+<div class="pub{% if p.award %} hl{% endif %}"><img src="{{ p.image }}" alt="" loading="lazy" width="180" height="112"><div>
+  <div class="t">{{ p.title }}</div>
+  <div class="a">{{ p.authors | replace_first: 'Kumar Ashutosh', '<b>Kumar Ashutosh</b>' }}</div>
+  {%- if p.authors contains '*' %}<div class="eq">* denotes equal contribution.</div>{% endif %}
+  <div class="v">{{ p.venue }} {{ p.year }}{% if p.award %}<span class="aw">{{ p.award }}</span>{% endif %}</div>
+  <div class="l">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>
+  {%- if p.tldr %}
+  <div class="tlrow"><button type="button" class="tlbtn" aria-expanded="false" aria-controls="tl-{{ p.id }}">TL;DR</button></div>
+  <div class="tldr" id="tl-{{ p.id }}" hidden>{{ p.tldr }}</div>
+  {%- endif %}
+</div></div>
+{%- endif %}{% endfor %}
+<h2>Earlier work</h2>
+<ol class="older">
+{%- for p in site.data.papers %}{% unless p.image %}
+  <li><a href="{{ p.links[0].url }}">{{ p.title }}</a>. <span class="v">{{ p.venue }} {{ p.year }}{% if p.award %}, {{ p.award }}{% endif %}</span></li>
+{%- endunless %}{% endfor %}
+</ol>

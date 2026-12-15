@@ -1,0 +1,16 @@
+{%- assign me = site.data.profile -%}
+<header class="hero" id="about"><div>
+  <h1>{{ me.name }}</h1>
+  <p class="role">{{ me.role }}</p>
+  <p>I am a Research Scientist at Meta Reality Labs, where I build AI-coach algorithms for Aria glasses that perceive human activity and help people learn real-world skills.</p>
+  <p>I completed my Ph.D. at UT Austin with <a href="https://www.cs.utexas.edu/~grauman/">Kristen Grauman</a>, with a thesis on video understanding for learning and assessing skill, and spent two years as a visiting researcher at FAIR. Before that, I earned a B.Tech and M.Tech in Electrical Engineering from IIT Bombay.</p>
+  <p>{{ me.personal }}</p>
+  <div class="links icons">
+    <a href="mailto:{{ me.email }}" aria-label="Email" title="Email">{% include lab/icons/mail.svg %}</a>
+    <a href="{{ me.links['CV'] }}" aria-label="CV" title="CV">{% include lab/icons/file-text.svg %}</a>
+    <a href="{{ me.links['Google Scholar'] }}" aria-label="Google Scholar" title="Google Scholar">{% include lab/icons/googlescholar.svg %}</a>
+    <a href="{{ me.links['GitHub'] }}" aria-label="GitHub" title="GitHub">{% include lab/icons/github.svg %}</a>
+    <a href="{{ me.links['LinkedIn'] }}" aria-label="LinkedIn" title="LinkedIn">{% include lab/icons/linkedin.svg %}</a>
+    <a href="{{ me.links['X'] }}" aria-label="X" title="X">{% include lab/icons/x.svg %}</a>
+  </div>
+</div><img class="photo" src="/assets/lab/me.jpg" alt="Portrait of {{ me.name }}" width="200" height="200"></header>

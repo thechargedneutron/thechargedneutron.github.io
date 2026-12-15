@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{%- comment -%} Research, Blog and Life share the hero, news and tab bar; each tab is its own page. {%- endcomment -%}
+{% include lab/hero.html %}
+<h2 id="news">News</h2>
+<ul class="news">{% for n in site.data.news limit: 6 %}<li><time>{{ n.date }}</time><span>{{ n.text }}</span></li>{% endfor %}</ul>
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <a href="/"{% if page.tab == 'research' %} aria-current="page"{% endif %}>Research<span class="c">{{ site.data.papers.size }}</span></a>
+  <a href="/blog/"{% if page.tab == 'blog' %} aria-current="page"{% endif %}>Blog<span class="c">{{ site.data.blog.size }}</span></a>
+  <a href="/life/"{% if page.tab == 'life' %} aria-current="page"{% endif %}>Life</a>
+</nav>
+<div class="tabpane">
+{{ content }}
+</div>

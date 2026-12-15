@@ -5,7 +5,7 @@
 #
 title: Kumar Ashutosh
 email:
-description: My personal webpage.
+description: "Kumar Ashutosh, Research Scientist at Meta Reality Labs, working on video understanding for human skill."
 url: "https://ashutoshkr.me" # the base hostname & protocol for your site (canonical domain)
 keywords: ["blog", "jekyll"]
 
@@ -89,6 +89,19 @@ plugins:
 defaults:
   - scope:
       path: "google1f85b18a1a3d219a.html"
+    values:
+      sitemap: false
+  # Old copies of the resume: keep the files online for existing links, but only cv.pdf is listed in the sitemap
+  - scope:
+      path: "Resume.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "Resume_Kumar_Ashutosh.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "Resume_Kumar_Ashutosh_Jan_2021.pdf"
     values:
       sitemap: false
 

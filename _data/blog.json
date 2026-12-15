@@ -1,0 +1,121 @@
+{
+ "rl-connect": {
+  "cat": "Projects",
+  "blurb": "Reinforcement learning agents (Q-learning, DQN, SARSA) for the game Dots and Boxes.",
+  "photo": "/assets/lab/posts/rl-connect.jpg",
+  "thumb": "/assets/lab/posts/rl-connect-thumb.jpg"
+ },
+ "do-we-travel-across-time": {
+  "cat": "Essays",
+  "blurb": "My thought on how Time Travel can actually be a reality and indeed we might be doing it unknowingly in many forms. Read this small piece to know what I think."
+ },
+ "japan-trip-3": {
+  "cat": "Travel",
+  "blurb": "The last weekends of my Sony internship in and around Tokyo."
+ },
+ "japan-trip-2": {
+  "cat": "Travel",
+  "blurb": "Weeks three to five of my Sony internship: FujiQ Highland, Odaiba and Yokohama Chinatown.",
+  "photo": "/assets/lab/posts/japan-trip-2.jpg",
+  "thumb": "/assets/lab/posts/japan-trip-2-thumb.jpg",
+  "caption": "Location: <a href=\"https://en.wikipedia.org/wiki/Yokohama_Chinatown\">Yokohama Chinatown, Japan</a>"
+ },
+ "other-projects": {
+  "cat": "Projects",
+  "blurb": "Course and competition projects, from real-time vowel detection on a DSP to optimal bidding in electricity markets.",
+  "photo": "/assets/lab/posts/other-projects.jpg",
+  "thumb": "/assets/lab/posts/other-projects-thumb.jpg"
+ },
+ "japan-trip-1": {
+  "cat": "Travel",
+  "blurb": "I am in Japan for eight weeks as an intern at Sony Corporation, Atsugi City, Kanagawa Prefecture - approx an hour and half from Tokyo. I will give a sincere effort to…",
+  "photo": "/assets/lab/posts/japan-trip-1.jpg",
+  "thumb": "/assets/lab/posts/japan-trip-1-thumb.jpg",
+  "caption": "Location: <a href=\"https://en.wikipedia.org/wiki/Kamakura\">Kamakura, Japan</a>"
+ },
+ "capture-the-flag": {
+  "cat": "Projects",
+  "blurb": "This project is aimed at exploring and experimenting various possibilities in Mobile based Augmented Reality. This project was carried out under the supervision of…",
+  "photo": "/assets/lab/posts/capture-the-flag.jpg",
+  "thumb": "/assets/lab/posts/capture-the-flag-thumb.jpg"
+ },
+ "virtual-keyboard": {
+  "cat": "Projects",
+  "blurb": "This is one of my many hobby projects done this semester. It is aimed at learning how to use hardware for AR/VR. I wanted to experiment with the Leap Motion…",
+  "photo": "/assets/lab/posts/virtual-keyboard.jpg",
+  "thumb": "/assets/lab/posts/virtual-keyboard-thumb.jpg"
+ },
+ "discrete-ADC": {
+  "cat": "Projects",
+  "blurb": "Following is the Final Report of the Electronic Design Lab. It contains motivation, flowchart of the work and results.",
+  "photo": "/assets/lab/posts/discrete-ADC.jpg",
+  "thumb": "/assets/lab/posts/discrete-ADC-thumb.jpg"
+ },
+ "ar-chess": {
+  "cat": "Projects",
+  "blurb": "To develop a fully functional Augmented Reality based Chess game application.",
+  "photo": "/assets/lab/posts/ar-chess.jpg",
+  "thumb": "/assets/lab/posts/ar-chess-thumb.jpg"
+ },
+ "geolocation-ar": {
+  "cat": "Projects",
+  "blurb": "To develop a fully functional Augmented Reality based Location Assistant.",
+  "photo": "/assets/lab/posts/geolocation-ar.jpg",
+  "thumb": "/assets/lab/posts/geolocation-ar-thumb.jpg"
+ },
+ "andaman-trip": {
+  "cat": "Travel",
+  "blurb": "A week across the Andaman Islands, from the Cellular Jail in Port Blair to Radhanagar Beach.",
+  "photo": "/assets/lab/posts/andaman-trip.jpg",
+  "thumb": "/assets/lab/posts/andaman-trip-thumb.jpg",
+  "caption": "Location: <a href=\"https://en.wikipedia.org/wiki/Havelock_Island\">Radhanagar Beach, Andaman</a>"
+ },
+ "risc-processor-design": {
+  "cat": "Projects",
+  "blurb": "This project was done as a part of the Microprocessors course at IIT Bombay. The microprocessor design was done for both multi-cycle and pipelined architecture. The…",
+  "photo": "/assets/lab/posts/risc-processor-design.jpg",
+  "thumb": "/assets/lab/posts/risc-processor-design-thumb.jpg"
+ },
+ "gsoc": {
+  "cat": "Open source",
+  "blurb": "Google Summer of Code is an annual Open Source program which selects open source enthusiasts who work on interesting projects under many different open source…",
+  "photo": "/assets/lab/posts/gsoc.jpg",
+  "thumb": "/assets/lab/posts/gsoc-thumb.jpg"
+ },
+ "nus": {
+  "cat": "Projects",
+  "blurb": "I was selected as a research intern under Prof Anastasios Bezerianos and Prof Nitish Thakor, at SINAPSE (Singapore Institute for Neurotechnology), at NUS (National…",
+  "photo": "/assets/lab/posts/nus.jpg",
+  "thumb": "/assets/lab/posts/nus-thumb.jpg"
+ },
+ "shaders-and-vtk": {
+  "cat": "Open source",
+  "blurb": "Two weeks of GSoC experiments with shaders and VTK visualizations."
+ },
+ "community-bonding-end": {
+  "cat": "Open source",
+  "blurb": "Wrapping up the GSoC community bonding period with DIPY: VTK, GLSL and a plan for the summer."
+ },
+ "rnd-first": {
+  "cat": "Projects",
+  "blurb": "Research and Development Project done under Prof Amit Sethi, IIT Bombay.",
+  "photo": "/assets/lab/posts/rnd-first.jpg",
+  "thumb": "/assets/lab/posts/rnd-first-thumb.jpg"
+ },
+ "selected-for-gsoc": {
+  "cat": "Open source",
+  "blurb": "Selected for Google Summer of Code 2018 with the Python Software Foundation."
+ },
+ "my-merged-prs": {
+  "cat": "Open source",
+  "blurb": "A list of my merged pull requests to scikit-learn."
+ },
+ "first-pr": {
+  "cat": "Open source",
+  "blurb": "Setting goals is the first step in turning the invisible into the visible."
+ },
+ "first-blog": {
+  "cat": "Essays",
+  "blurb": "Why I started a blog, and a first try at Jekyll."
+ }
+}
